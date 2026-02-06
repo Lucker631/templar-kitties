@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Templar Kitties | Eternal Crusade of Cuteness</title>
+    <style>
+        :root {
+            --primary: #000000;
+            --secondary: #FFFFFF;
+            --accent: #B8860B; /* Dark Goldenrod */
+            --text: #e0e0e0;
+        }
+        body {
+            margin: 0;
+            font-family: 'Georgia', serif;
+            background-color: #121212;
+            color: var(--text);
+        }
+        header {
+            background-color: var(--primary);
+            border-bottom: 2px solid var(--accent);
+            padding: 1rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: var(--accent);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+        nav a {
+            color: var(--secondary);
+            text-decoration: none;
+            margin-left: 2rem;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+        }
+        nav a:hover {
+            color: var(--accent);
+        }
+        .hero {
+            height: 60vh;
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://placekitten.com/1200/800');
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 2rem;
+        }
+        .hero h1 {
+            font-size: 3.5rem;
+            color: var(--secondary);
+            margin-bottom: 0.5rem;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.8);
+        }
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 600px;
+            font-style: italic;
+        }
+        .content {
+            padding: 4rem 2rem;
+            max-width: 1000px;
+            margin: auto;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2rem;
+        }
+        .card {
+            background: #1e1e1e;
+            border: 1px solid var(--accent);
+            padding: 1.5rem;
+            border-radius: 4px;
+        }
+        .card img {
+            width: 100%;
+            border-radius: 2px;
+            margin-bottom: 1rem;
+        }
+        footer {
+            background: #0a0a0a;
+            padding: 2rem;
+            text-align: center;
+            border-top: 1px solid #333;
+            font-size: 0.8rem;
+            color: #666;
+        }
+        .cta-button {
+            display: inline-block;
+            margin-top: 2rem;
+            padding: 1rem 2.5rem;
+            background: var(--accent);
+            color: black;
+            text-decoration: none;
+            font-weight: bold;
+            text-transform: uppercase;
+            border-radius: 2px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">Templar Kitties</div>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">Gallery</a>
+            <a href="#">Codex</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>NO PITY. NO REMORSE. NO CUCUMBERS.</h1>
+        <p>In the grim darkness of the far future, there is only purring... and eternal crusade against the enemies of the Golden Meow.</p>
+        <a href="#" class="cta-button">Join the Crusade</a>
+    </section>
+
+    <div class="content">
+        <div class="card">
+            <img src="https://placekitten.com/400/300" alt="Templar Kitten 1">
+            <h3>The High Marshall's Favorite</h3>
+            <p>Brother-Kitten Barnaby leads the charge into the yarn bin with righteous fury.</p>
+        </div>
+        <div class="card">
+            <img src="https://placekitten.com/401/300" alt="Templar Kitten 2">
+            <h3>Litanies of Naptime</h3>
+            <p>Every nap is a tactical maneuver in the name of the Emperor.</p>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Templar Kitties. For the Emperor and the Catnip.</p>
+        <p>Disclaimer: Black Templars, Space Marines, and Warhammer 40,000 are &reg; and &copy; Games Workshop Limited. This is a non-commercial fan project. Kitties are &copy; Nature.</p>
+    </footer>
+</body>
+</html>
